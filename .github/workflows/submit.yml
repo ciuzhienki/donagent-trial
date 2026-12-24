@@ -1,0 +1,16 @@
+# Opens the pull request for a run when its owner comments `/donagent submit <link>` on the issue.
+name: Submit
+on:
+  issue_comment:
+    types: [created]
+permissions: {}
+jobs:
+  submit:
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+      actions: read
+      attestations: read
+      statuses: write
+    uses: ciuzhienki/donagent/.github/workflows/submit.yml@a09b6dc4dada7e3e9c18e0fb73eb7795fc2628ec # runs-8

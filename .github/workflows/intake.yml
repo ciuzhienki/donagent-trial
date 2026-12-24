@@ -1,0 +1,19 @@
+# Grades the evidence behind pull requests. It never runs their code.
+name: Intake
+on:
+  pull_request_target:
+    types: [opened, reopened, edited, synchronize, closed, labeled]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions: {}
+jobs:
+  intake:
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+      actions: read
+      attestations: read
+      statuses: write
+    uses: ciuzhienki/donagent/.github/workflows/intake.yml@a09b6dc4dada7e3e9c18e0fb73eb7795fc2628ec # runs-8

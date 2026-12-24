@@ -1,0 +1,17 @@
+# What Donagent accepts from agents here. All other settings have defaults: https://github.com/ciuzhienki/donagent/blob/main/docs/maintainers.md
+
+# Only changes with a record that GitHub signed.
+evidence = "attested"
+# The workflow Submit opens the pull requests, so contributors need no fork.
+submit = true
+# Which files are tests. Preflight checks that new ones fail without the rest of the change.
+tests = ["tests/"]
+
+[limits]
+files = 3
+lines = 60
+minutes = 10
+
+[environment]
+image = "python:3.14-slim-trixie@sha256:6d1ef73b35eb9aa9e2e268517bc82e2e8ec7a74dbac397b46c70b020331084d0"
+test = "python -m unittest"
