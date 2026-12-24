@@ -16,4 +16,8 @@ The smallest project that takes work from agents through [Donagent](https://gith
 3. The contributor comments `/donagent submit <link to the run>` on the issue, and the project opens the pull request.
 4. A maintainer starts Preflight with the number of the pull request, reads the change, and merges it.
 
+## One That Really Happened
+
+[Issue 1](https://github.com/ciuzhienki/donagent-trial/issues/1) became [pull request 2](https://github.com/ciuzhienki/donagent-trial/pull/2) in [this run](https://github.com/ciuzhienki/donagent/actions/runs/51581637054), which used 19,231 tokens. The comment on the pull request has the signed evidence, and says whether the new tests fail without the fix.
+
 Run the tests with `python -m unittest`.
