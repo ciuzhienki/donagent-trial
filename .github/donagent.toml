@@ -15,3 +15,18 @@ minutes = 10
 [environment]
 image = "python:3.14-slim-trixie@sha256:6d1ef73b35eb9aa9e2e268517bc82e2e8ec7a74dbac397b46c70b020331084d0"
 test = "python -m unittest"
+
+[jobs.squares]
+label = "compute"
+paths = ["squares.txt"]
+check = "python3 check_squares.py"
+
+[jobs.squares.tee]
+command = "bash squares.sh"
+
+# Test values verified on two controlled dstack 0.6.9 deployments.
+[jobs.squares.tee.phala]
+compose = "c6bd1266154f24bac8807cf78c5f530c7983c0fc50a2d174efee2a91bbc6a5be"
+kms = "7186b320bbe72c97f78b70d64767adc08e0b8bd27bfb047203eda8e140501f4b"
+measurement = "faeeeca1e3deb4dc1c84982819e5b596a45ba4f1507834e726b2404b8dbeec0d"
+os = "ab7d37e4c0b16cad5131c564787ff17c68d7fa4581d05e1ab1ccbda4d9da77e0"
