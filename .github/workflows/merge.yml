@@ -1,0 +1,16 @@
+name: Merge reviewed work
+on:
+  issue_comment:
+    types: [created]
+permissions: {}
+jobs:
+  merge:
+    if: github.event.issue.pull_request && startsWith(github.event.comment.body, '/donagent reviewed https://github.com/')
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+      actions: read
+      attestations: read
+      statuses: write
+    uses: ciuzhienki/donagent/.github/workflows/merge.yml@631e92d07bab0fa7f543a072c3dfa640545a359e

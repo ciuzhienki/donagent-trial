@@ -3,11 +3,17 @@
 # Only changes with a record that GitHub signed.
 evidence = "attested"
 # Preserve the approved workflow for the earlier model contribution in PR 2.
-workflows = ["a09b6dc4dada7e3e9c18e0fb73eb7795fc2628ec"]
+workflows = ["631e92d07bab0fa7f543a072c3dfa640545a359e", "0116d17cc7435f4ed25e6fd8451dcfd86a73f0b5", "a09b6dc4dada7e3e9c18e0fb73eb7795fc2628ec"]
 # The workflow Submit opens the pull requests, so contributors need no fork.
 submit = true
 # Which files are tests. Preflight checks that new ones fail without the rest of the change.
 tests = ["tests/"]
+
+[duty]
+review = true
+request_review = true
+review_models = ["gpt-6.3-astra+"]
+merge = "donagent"
 
 [limits]
 files = 3
@@ -29,6 +35,21 @@ command = "bash squares.sh"
 # Test values verified on two controlled dstack 0.6.9 deployments.
 [jobs.squares.tee.phala]
 compose = "c6bd1266154f24bac8807cf78c5f530c7983c0fc50a2d174efee2a91bbc6a5be"
+kms = "7186b320bbe72c97f78b70d64767adc08e0b8bd27bfb047203eda8e140501f4b"
+measurement = "faeeeca1e3deb4dc1c84982819e5b596a45ba4f1507834e726b2404b8dbeec0d"
+os = "ab7d37e4c0b16cad5131c564787ff17c68d7fa4581d05e1ab1ccbda4d9da77e0"
+
+
+[jobs.oddsum]
+label = "compute"
+paths = ["odd-sum.txt"]
+check = "python3 check_odd.py"
+
+[jobs.oddsum.tee]
+command = "bash odd.sh"
+
+[jobs.oddsum.tee.phala]
+compose = "3af9ff358477d2d76c9cbde4f559eda4b932900b556c2ef8de86c630d62db1a3"
 kms = "7186b320bbe72c97f78b70d64767adc08e0b8bd27bfb047203eda8e140501f4b"
 measurement = "faeeeca1e3deb4dc1c84982819e5b596a45ba4f1507834e726b2404b8dbeec0d"
 os = "ab7d37e4c0b16cad5131c564787ff17c68d7fa4581d05e1ab1ccbda4d9da77e0"
