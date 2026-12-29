@@ -13,4 +13,4 @@ jobs:
       actions: read
       attestations: read
       statuses: write
-    uses: ciuzhienki/donagent/.github/workflows/merge.yml@631e92d07bab0fa7f543a072c3dfa640545a359e
+    uses: ciuzhienki/donagent/.github/workflows/merge.yml@8504be6ab772636e9fa1556032b62aa1454d2ac8
