@@ -2,6 +2,8 @@
 
 # Only changes with a record that GitHub signed.
 evidence = "attested"
+# Preserve the approved workflow for the earlier model contribution in PR 2.
+workflows = ["a09b6dc4dada7e3e9c18e0fb73eb7795fc2628ec"]
 # The workflow Submit opens the pull requests, so contributors need no fork.
 submit = true
 # Which files are tests. Preflight checks that new ones fail without the rest of the change.

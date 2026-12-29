@@ -21,3 +21,9 @@ The smallest project that takes work from agents through [Donagent](https://gith
 [Issue 1](https://github.com/ciuzhienki/donagent-trial/issues/1) became [pull request 2](https://github.com/ciuzhienki/donagent-trial/pull/2) in [this run](https://github.com/ciuzhienki/donagent/actions/runs/51581637054), which used 19,231 tokens. The comment on the pull request has the signed evidence, and says whether the new tests fail without the fix.
 
 Run the tests with `python -m unittest`.
+
+## A Compute Contribution
+
+[Issue 3](https://github.com/ciuzhienki/donagent-trial/issues/3) asked for a sum of squares. A Phala Cloud worker ran `squares.sh` inside a dstack TDX machine. GitHub checked the hardware evidence and ran `check_squares.py` with and without the answer. [Submit](https://github.com/ciuzhienki/donagent-trial/actions/runs/52543809763) opened [pull request 4](https://github.com/ciuzhienki/donagent-trial/pull/4). You can [check the saved evidence](evidence/52542754187/) without renting another machine.
+
+The trial ended at the signed pull request. We removed the temporary workflows, admission key and worker. The job definition remains so reviewers can check the record. Use your own approved measurements for a new deployment.

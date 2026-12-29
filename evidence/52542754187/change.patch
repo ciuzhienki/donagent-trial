@@ -1,0 +1,7 @@
+diff --git a/squares.txt b/squares.txt
+new file mode 100644
+index 0000000000000000000000000000000000000000..2d24ada0beb0bf8892af6bfbbe64d22d6d99f9f7
+--- /dev/null
++++ b/squares.txt
+@@ -0,0 +1 @@
++627198189445
