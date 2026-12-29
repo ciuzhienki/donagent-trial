@@ -53,3 +53,15 @@ compose = "3af9ff358477d2d76c9cbde4f559eda4b932900b556c2ef8de86c630d62db1a3"
 kms = "7186b320bbe72c97f78b70d64767adc08e0b8bd27bfb047203eda8e140501f4b"
 measurement = "faeeeca1e3deb4dc1c84982819e5b596a45ba4f1507834e726b2404b8dbeec0d"
 os = "ab7d37e4c0b16cad5131c564787ff17c68d7fa4581d05e1ab1ccbda4d9da77e0"
+
+[machines.trial]
+owner = "ciuzhienki"
+id = 75015912
+key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIC9Yp7jk2+gtJa+MJcxdCpnxjPzVVJBUF3zNNBpOuRvu"
+about = "Ephemeral GitHub Codespace for one job"
+
+[jobs.bytes]
+label = "compute"
+paths = ["bytes.txt"]
+machines = ["trial"]
+check = "python3 check_bytes.py"
