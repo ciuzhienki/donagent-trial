@@ -1,0 +1,25 @@
+name: Check access without a worker
+on:
+  workflow_call:
+    secrets:
+      DONAGENT_TEE_KEY:
+        required: false
+permissions: {}
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Refuse a key outside the environment
+        run: test -z "$OPEN"
+        env:
+          OPEN: ${{ secrets.DONAGENT_TEE_KEY && 'exposed' || '' }}
+  check:
+    needs: plan
+    environment: donagent
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check the protected admission key for the squares job
+        run: '[[ $ADMISSION =~ ^[0-9a-f]{64}$ ]]'
+        shell: bash
+        env:
+          ADMISSION: ${{ secrets.DONAGENT_TEE_KEY }}

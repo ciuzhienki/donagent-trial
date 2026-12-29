@@ -18,3 +18,5 @@ jobs:
       agent: compute
       model: squares
       provider: phala
+    secrets:
+      DONAGENT_TEE_KEY: ${{ secrets.DONAGENT_TEE_KEY }}
