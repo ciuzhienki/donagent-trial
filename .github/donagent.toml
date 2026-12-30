@@ -10,7 +10,7 @@ submit = true
 tests = ["tests/"]
 
 [duty]
-tokens = 40000
+tokens = 140000
 review = true
 request_review = true
 review_models = ["gpt-6.3-astra+", "claude-opus-5-6+"]
