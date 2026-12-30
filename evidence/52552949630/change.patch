@@ -1,0 +1,7 @@
+diff --git a/odd-sum.txt b/odd-sum.txt
+new file mode 100644
+index 0000000000000000000000000000000000000000..2b45e4e725be24bd535aebe427c2b05d17d771dc
+--- /dev/null
++++ b/odd-sum.txt
+@@ -0,0 +1 @@
++16000000

@@ -11,5 +11,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest
+      - run: python3 check_comparison.py
+        if: hashFiles('comparison.txt') != ''
       - run: python3 check_odd.py
         if: hashFiles('odd-sum.txt') != ''

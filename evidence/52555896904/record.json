@@ -1,0 +1,61 @@
+{
+  "repository": {
+    "name": "ciuzhienki/donagent-trial",
+    "id": 1510065025
+  },
+  "base": "9ac69592d4091e5c0f3528ffc6c82c78158273c5",
+  "change": {
+    "tree": "cd25c16b6e3bc0f5e52e4af6ad4c96b8f5a059db",
+    "patch": "e6a0a8229f048c10f5aa1c179af296165ca699172e5d4add75cee362ed660bc0",
+    "files": 1,
+    "lines": 1
+  },
+  "task": {
+    "kind": "issue",
+    "number": 5,
+    "sha256": "6eb7c319fcca485d8d6b417564c0e3e8d424553d42ee32134ef079cc36f6d1db",
+    "simple": false
+  },
+  "job": "oddsum",
+  "machine": "tdx",
+  "cloud": {
+    "requested_sha256": "726692d0fbf371c7d016ee5c70dc94db66e42a6d2f2f921f96d95304256598b4",
+    "base_exit": 1
+  },
+  "seconds": null,
+  "tee": {
+    "platform": "phala",
+    "pins": {
+      "os": "ab7d37e4c0b16cad5131c564787ff17c68d7fa4581d05e1ab1ccbda4d9da77e0",
+      "kms": "7186b320bbe72c97f78b70d64767adc08e0b8bd27bfb047203eda8e140501f4b",
+      "compose": "3af9ff358477d2d76c9cbde4f559eda4b932900b556c2ef8de86c630d62db1a3",
+      "measurement": "faeeeca1e3deb4dc1c84982819e5b596a45ba4f1507834e726b2404b8dbeec0d"
+    },
+    "output": "odd-sum.txt",
+    "request_sha256": "ddfc43a5e857d45be85e93c395fd7ffadd00292eab88c32fe20b40b12aa033f8",
+    "answer_sha256": "33af8436cb9c3616da419e24e10fd5914479204137814751b047838330a403e1",
+    "evidence_sha256": "661710eacc2a1bd3e7c08e22171bb2f1e37e330f6c01c72a1e8d5b28cb4bb2a6",
+    "challenge": "c9ad0594c1c72cdd70e9110887cd2d2d2c1f38dd5457e9d405e12609e6e9861b",
+    "instance": "b01cbd253b64b1db540c99e250ed59310496445e",
+    "device": "c4691f9c88f44e05cbc45521678e72b99fcd54fa35d302f13e8f9fa9727f33a6",
+    "aggregate": "b07d9da892765b67b3251511131d72cb106a56de26352d22af41f32fc3e46a42",
+    "run_id": 52555896904,
+    "attempt": 1
+  },
+  "rehearsal": false,
+  "tests": {
+    "command": "python3 check_odd.py",
+    "image": "python:3.14-slim-trixie@sha256:6d1ef73b35eb9aa9e2e268517bc82e2e8ec7a74dbac397b46c70b020331084d0",
+    "environment": "b125246c0b11d6170eeed2ae485fea58ad71c75326f8c047ab695e4c2fdf89bf",
+    "passed": true
+  },
+  "guest": false,
+  "run": {
+    "repository_id": 1510065025,
+    "run_id": 52555896904,
+    "attempt": 1,
+    "actor": "ciuzhienki",
+    "actor_id": 75015912,
+    "workflow": "8504be6ab772636e9fa1556032b62aa1454d2ac8"
+  }
+}
