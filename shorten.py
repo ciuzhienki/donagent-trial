@@ -5,4 +5,6 @@ def shorten(text: str, width: int) -> str:
     """Return the text, cut to at most `width` characters. A cut text ends with "..."."""
     if len(text) <= width:
         return text
-    return text[:width] + "..."
+    if width < 3:
+        return text[:width]
+    return text[:width - 3] + "..."
