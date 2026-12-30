@@ -13,4 +13,4 @@ jobs:
       actions: read
       attestations: read
       statuses: write
-    uses: ciuzhienki/donagent/.github/workflows/submit.yml@8504be6ab772636e9fa1556032b62aa1454d2ac8
+    uses: ciuzhienki/donagent/.github/workflows/submit.yml@8b60e35ae32573151cc7d62484af54e674739b68

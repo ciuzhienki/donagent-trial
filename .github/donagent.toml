@@ -3,13 +3,14 @@
 # Only changes with a record that GitHub signed.
 evidence = "attested"
 # Preserve the approved workflow for the earlier model contribution in PR 2.
-workflows = ["8504be6ab772636e9fa1556032b62aa1454d2ac8", "631e92d07bab0fa7f543a072c3dfa640545a359e", "0116d17cc7435f4ed25e6fd8451dcfd86a73f0b5", "a09b6dc4dada7e3e9c18e0fb73eb7795fc2628ec"]
+workflows = ["8b60e35ae32573151cc7d62484af54e674739b68", "8504be6ab772636e9fa1556032b62aa1454d2ac8", "631e92d07bab0fa7f543a072c3dfa640545a359e", "0116d17cc7435f4ed25e6fd8451dcfd86a73f0b5", "a09b6dc4dada7e3e9c18e0fb73eb7795fc2628ec"]
 # The workflow Submit opens the pull requests, so contributors need no fork.
 submit = true
 # Which files are tests. Preflight checks that new ones fail without the rest of the change.
 tests = ["tests/"]
 
 [duty]
+tokens = 40000
 review = true
 request_review = true
 review_models = ["gpt-6.3-astra+", "claude-opus-5-6+"]
