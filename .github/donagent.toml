@@ -9,13 +9,6 @@ submit = true
 # Which files are tests. Preflight checks that new ones fail without the rest of the change.
 tests = ["tests/"]
 
-[duty]
-tokens = 140000
-review = true
-request_review = true
-review_models = ["gpt-6.3-astra+", "claude-opus-5-6+"]
-merge = "donagent"
-
 [limits]
 files = 3
 lines = 60

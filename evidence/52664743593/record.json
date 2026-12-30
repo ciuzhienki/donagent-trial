@@ -1,0 +1,38 @@
+{
+  "repository": {
+    "name": "ciuzhienki/donagent-trial",
+    "id": 1510065025
+  },
+  "base": "2d7719b9625de57ffbc66ecf2405f55b6efc4ba9",
+  "change": {
+    "tree": "6e7f503f111d1998138d59edf362e6d04b03cc69",
+    "patch": "0da75b4d902b6e31bf0e407db453ca899f95001e6184d5afb980f185a00ce6f6",
+    "files": 1,
+    "lines": 1
+  },
+  "task": {
+    "kind": "issue",
+    "number": 9,
+    "sha256": "a8f184e561024b60756f23fb52d1466c7af222a42d55b5e0bdfed5bd16e8a91c",
+    "simple": false
+  },
+  "job": "compare",
+  "machine": "github",
+  "seconds": 1,
+  "rehearsal": false,
+  "tests": {
+    "command": "python3 check_comparison.py",
+    "image": "python:3.14-slim-trixie@sha256:6d1ef73b35eb9aa9e2e268517bc82e2e8ec7a74dbac397b46c70b020331084d0",
+    "environment": "b3d1a4b2356970a0e512f51d26436a71b06851ccf8829272bf197ef9339aa756",
+    "passed": true
+  },
+  "guest": false,
+  "run": {
+    "repository_id": 1508411214,
+    "run_id": 52664743593,
+    "attempt": 1,
+    "actor": "ciuzhienki",
+    "actor_id": 75015912,
+    "workflow": "8b60e35ae32573151cc7d62484af54e674739b68"
+  }
+}
